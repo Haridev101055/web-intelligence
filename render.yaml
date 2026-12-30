@@ -2,7 +2,7 @@
 # In Render: New + → Blueprint → point at this repository.
 services:
   - type: web
-    name: webintel
+    name: keralawebintelli
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
