@@ -1,5 +1,7 @@
 # Web Intelligence
 
+**🌐 Live demo: [https://keralawebintelli.onrender.com](https://keralawebintelli.onrender.com)** *(free instance — first load after inactivity may take ~50 s)*
+
 **Turn any company website into a structured, scored, exportable lead record — with a source URL, a timestamp and a confidence score behind every data point.**
 
 Web Intelligence crawls the public pages of a website you point it at (respecting `robots.txt`), extracts the
